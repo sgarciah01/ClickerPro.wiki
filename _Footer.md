@@ -1,1 +1,1 @@
-Mr. Clicker             Desarrollo de Interfaces             Sergio García Hernández
+Mr. Clicker | Desarrollo de Interfaces | Sergio García Hernández
